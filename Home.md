@@ -6,7 +6,10 @@ See [README.md](https://github.com/JetBrains-Research/snakecharm/blob/master/REA
 
 # Setup Snakemake support
 
-To enable all code insight features (e.g. code completion for `directory`, `touch`, etc methods) please configure Python SDK with installed snakemake package.
+To enable all code insight features (e.g. code completion for `directory`, `touch`, etc methods) please configure Python SDK with installed snakemake package. Otherwise you could see errors like:
+
+  ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_no_snakemake.png)
+
 
 **In PyCharm:**
 * PyCharm | Preferences | Project: <name> | Project Interpreter
@@ -22,6 +25,9 @@ To enable all code insight features (e.g. code completion for `directory`, `touc
 
   ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_configured.png)
 
+* Wait until indexing and updating python library skeletons has finished
+
+  ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_updating_indexes.png)
   
 **Expected Result:**
 

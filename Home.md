@@ -6,7 +6,7 @@ See [README.md](https://github.com/JetBrains-Research/snakecharm/blob/master/REA
 
 # Setup Snakemake support
 
-To enable all code insight features (e.g. code completion for `directory`, `touch`, etc methods) please configure Python SDK with installed snakemake package. 
+To enable all code insight features (e.g. code completion for `directory`, `touch` etc methods) please configure Python SDK with installed snakemake package. 
 
 Otherwise not all smart code insight features will be enabled and you could see errors like `Unresolved reference` for all snakemake specific methods.
 

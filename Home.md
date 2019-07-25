@@ -10,14 +10,21 @@ To enable all code insight features (e.g. code completion for `directory`, `touc
 
 **In PyCharm:**
 * PyCharm | Preferences | Project: <name> | Project Interpreter
-  <img>
+
+  ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_settings.png)
+
 * Press `gear` icon and choose 'Add..'
 * Select Python Interpreter, e.g. `Conda Environment | Existing environment | Interpreter: some conda env with snakemake package installed`. Press OK.
-  <img>
+
+  ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_add.png)
+
 * Ensure that project interpreter is set. Press OK. 
-  <img>
+
+  ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_configured.png)
+
+  
 **Expected Result:**
 
 Code completion works for Snakemake specific methods and usages of these methods not highlighted with `Unresolved reference` error.
 
-<img>
+![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/expected_result.png)

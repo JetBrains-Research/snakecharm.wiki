@@ -1,5 +1,7 @@
 # About
 
+**SnakeCharm** is a plugin for [PyCharm](https://www.jetbrains.com/pycharm/) / [IntelliJ Platform IDEs](https://www.jetbrains.com/products.html?fromMenu#type=ide) which adds support for [Snakemake](https://snakemake.readthedocs.io/en/stable/) workflows language
+
 # Installation
 
 See [README.md](https://github.com/JetBrains-Research/snakecharm/blob/master/README.md)

@@ -6,13 +6,12 @@ See [README.md](https://github.com/JetBrains-Research/snakecharm/blob/master/REA
 
 # Setup Snakemake support
 
-To enable all code insight features (e.g. code completion for `directory`, `touch`, etc methods) please configure Python SDK with installed snakemake package. Otherwise you could see errors like:
+To enable all code insight features (e.g. code completion for `directory`, `touch`, etc methods) please configure Python SDK with installed snakemake package. 
 
-  ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_no_snakemake.png)
+Otherwise not all smart code insight features will be enabled and you could see errors like `Unresolved reference` for all snakemake specific methods.
 
-
-**In PyCharm:**
-* PyCharm | Preferences | Project: <name> | Project Interpreter
+### In PyCharm:
+* Open `PyCharm | Preferences | Project: <name> | Project Interpreter`
 
   ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_settings.png)
 
@@ -29,8 +28,14 @@ To enable all code insight features (e.g. code completion for `directory`, `touc
 
   ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_updating_indexes.png)
   
-**Expected Result:**
+### Example: Snakemake support is configured:
 
 Code completion works for Snakemake specific methods and usages of these methods not highlighted with `Unresolved reference` error.
 
 ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/expected_result.png)
+
+### Example: Interpreter with snakemake not configured:
+
+In this case not all smart code insight features are enabled and you could see errors like `Unresolved reference` for all snakemake specific methods.
+
+  ![alt text](https://github.com/JetBrains-Research/snakecharm/wiki/images/setup_support/proj_interp_no_snakemake.png)
